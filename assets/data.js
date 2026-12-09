@@ -44,7 +44,7 @@ window.SITE_DATA = {
     "dateLabel": "portfolio 2020 — 2026",
     "dateBig": "chloe's",
     "portrait": {
-      "src": "assets/img/s02-01.jpg",
+      "src": "assets/img/s02-01.webp",
       "alt": "chloe",
       "cap": "portrait — 2026 · shanghai"
     }
@@ -203,7 +203,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p1-baixiong-t.png",
+          "src": "assets/img/upload-p1-baixiong-t.webp",
           "alt": "白熊喝喝 店铺主页",
           "cap": "白熊喝喝 · 店铺笔记",
           "em": true
@@ -214,7 +214,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p8-baixiong-note.jpg",
+          "src": "assets/img/upload-p8-baixiong-note.webp",
           "alt": "白熊喝喝 爆款笔记",
           "cap": "爆款笔记",
           "em": true
@@ -225,7 +225,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/s08-01.jpg",
+          "src": "assets/img/s08-01.webp",
           "alt": "店铺数据增长",
           "cap": "店铺数据增长",
           "em": true
@@ -236,7 +236,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p9-tmall-product.jpg",
+          "src": "assets/img/upload-p9-tmall-product.webp",
           "alt": "商品详情页文案",
           "cap": "商品详情页",
           "em": true
@@ -276,7 +276,7 @@ window.SITE_DATA = {
           "main": true,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p7-baodao-page.jpg",
+          "src": "assets/img/upload-p7-baodao-page.webp",
           "alt": "宝岛素人说 抖音主页",
           "cap": "宝岛素人说",
           "em": true
@@ -287,7 +287,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/upload-p10-huodong-poster.jpg",
+          "src": "assets/img/upload-p10-huodong-poster.webp",
           "alt": "活动策划",
           "cap": "活动策划",
           "em": true
@@ -298,7 +298,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/upload-p6-sunset-group.jpg",
+          "src": "assets/img/upload-p6-sunset-group.webp",
           "alt": "户外领队",
           "cap": "户外领队",
           "em": true
@@ -338,7 +338,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/s14-01.jpg",
+          "src": "assets/img/s14-01.webp",
           "alt": "M大生活 公众号",
           "cap": "「M大生活」",
           "em": false
@@ -349,7 +349,7 @@ window.SITE_DATA = {
           "main": true,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p5-mdashenghuo.jpg",
+          "src": "assets/img/upload-p5-mdashenghuo.webp",
           "alt": "M大生活 公众号文章列表",
           "cap": "公众号推文",
           "em": true
@@ -394,7 +394,7 @@ window.SITE_DATA = {
           "main": true,
           "wrap": "",
           "imgCls": "",
-          "src": "assets/img/upload-p2-sop-mindmap.jpg",
+          "src": "assets/img/upload-p2-sop-mindmap.webp",
           "alt": "工作流思维导图",
           "cap": "工作流思维导图",
           "em": false
@@ -434,7 +434,7 @@ window.SITE_DATA = {
           "main": true,
           "wrap": "ph4",
           "imgCls": "ph4-phone",
-          "src": "assets/img/upload-p3-100w-t.png",
+          "src": "assets/img/upload-p3-100w-t.webp",
           "alt": "小红书百万阅读提示",
           "cap": "小红书爆款",
           "em": true
@@ -445,7 +445,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/s20-04.jpg",
+          "src": "assets/img/s20-04.webp",
           "alt": "摄影作品",
           "cap": "摄影·人像",
           "em": true
@@ -483,47 +483,47 @@ window.SITE_DATA = {
     "h2en": "Photography",
     "photos": [
       {
-        "src": "assets/img/s20-01.jpg",
+        "src": "assets/img/s20-01.webp",
         "alt": "摄影作品",
         "cap": "喀纳斯湖"
       },
       {
-        "src": "assets/img/s20-02.jpg",
+        "src": "assets/img/s20-02.webp",
         "alt": "摄影作品",
         "cap": "赛里木湖"
       },
       {
-        "src": "assets/img/s20-03.jpg",
+        "src": "assets/img/s20-03.webp",
         "alt": "摄影作品",
         "cap": "松赞林寺"
       },
       {
-        "src": "assets/img/s20-05.jpg",
+        "src": "assets/img/s20-05.webp",
         "alt": "摄影作品",
         "cap": "古建"
       },
       {
-        "src": "assets/img/s20-06.jpg",
+        "src": "assets/img/s20-06.webp",
         "alt": "摄影作品",
         "cap": "园林"
       },
       {
-        "src": "assets/img/s20-07.jpg",
+        "src": "assets/img/s20-07.webp",
         "alt": "摄影作品",
         "cap": "林间"
       },
       {
-        "src": "assets/img/s20-08.jpg",
+        "src": "assets/img/s20-08.webp",
         "alt": "摄影作品",
         "cap": "街道"
       },
       {
-        "src": "assets/img/s20-09.jpg",
+        "src": "assets/img/s20-09.webp",
         "alt": "摄影作品",
         "cap": "现代"
       },
       {
-        "src": "assets/img/s20-10.jpg",
+        "src": "assets/img/s20-10.webp",
         "alt": "摄影作品",
         "cap": "美食"
       }
