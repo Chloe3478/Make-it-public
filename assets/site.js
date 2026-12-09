@@ -64,7 +64,7 @@
       '</div>' +
       '<div class="s-hero-side">' +
         '<figure>' +
-          '<img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '">' +
+          '<img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" fetchpriority="high" decoding="async">' +
           '<figcaption>' + esc(p.cap) + '</figcaption>' +
         '</figure>' +
       '</div>';
@@ -161,7 +161,10 @@
       '<div class="s-stripwrap">' +
         '<div class="s-strip">' +
           (d.photos || []).map(function (p) {
-            return '<figure><img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async">' +
+            return '<figure><img src="' + esc(p.src) + '"' +
+                   (p.w ? ' srcset="' + esc(p.src.replace(/\.webp$/, '-480.webp')) + ' 480w, ' +
+                                      esc(p.src) + ' ' + p.w + 'w" sizes="(max-width: 640px) 92vw, 190px"' : '') +
+                   ' alt="' + esc(p.alt) + '" loading="lazy" decoding="async" fetchpriority="low">' +
                    '<figcaption>' + esc(p.cap) + '</figcaption></figure>';
           }).join('') +
         '</div>' +
@@ -187,7 +190,8 @@
      ========================================================= */
   function figureHTML(f) {
     var img = '<img' + (f.imgCls ? ' class="' + esc(f.imgCls) + '"' : '') +
-               ' src="' + esc(f.src) + '" alt="' + esc(f.alt) + '">';
+               ' src="' + esc(f.src) + '" alt="' + esc(f.alt) + '"' +
+               ' loading="lazy" decoding="async" fetchpriority="low">';
     if (f.wrap) img = '<div class="' + esc(f.wrap) + '">' + img + '</div>';
     return '<figure' + (f.cls ? ' class="' + esc(f.cls) + '"' : '') +
            (f.href ? ' data-href="' + esc(safeHref(f.href)) + '"' : '') + '>' +

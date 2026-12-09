@@ -445,7 +445,7 @@ window.SITE_DATA = {
           "main": false,
           "wrap": "ph4",
           "imgCls": "ph4-frame",
-          "src": "assets/img/s20-04.webp",
+          "src": "assets/img/s20-04.webp", "w": 1049,
           "alt": "摄影作品",
           "cap": "摄影·人像",
           "em": true
@@ -483,47 +483,47 @@ window.SITE_DATA = {
     "h2en": "Photography",
     "photos": [
       {
-        "src": "assets/img/s20-01.webp",
+        "src": "assets/img/s20-01.webp", "w": 1060,
         "alt": "摄影作品",
         "cap": "喀纳斯湖"
       },
       {
-        "src": "assets/img/s20-02.webp",
+        "src": "assets/img/s20-02.webp", "w": 1112,
         "alt": "摄影作品",
         "cap": "赛里木湖"
       },
       {
-        "src": "assets/img/s20-03.webp",
+        "src": "assets/img/s20-03.webp", "w": 1041,
         "alt": "摄影作品",
         "cap": "松赞林寺"
       },
       {
-        "src": "assets/img/s20-05.webp",
+        "src": "assets/img/s20-05.webp", "w": 1049,
         "alt": "摄影作品",
         "cap": "古建"
       },
       {
-        "src": "assets/img/s20-06.webp",
+        "src": "assets/img/s20-06.webp", "w": 1050,
         "alt": "摄影作品",
         "cap": "园林"
       },
       {
-        "src": "assets/img/s20-07.webp",
+        "src": "assets/img/s20-07.webp", "w": 1049,
         "alt": "摄影作品",
         "cap": "林间"
       },
       {
-        "src": "assets/img/s20-08.webp",
+        "src": "assets/img/s20-08.webp", "w": 1050,
         "alt": "摄影作品",
         "cap": "街道"
       },
       {
-        "src": "assets/img/s20-09.webp",
+        "src": "assets/img/s20-09.webp", "w": 1053,
         "alt": "摄影作品",
         "cap": "现代"
       },
       {
-        "src": "assets/img/s20-10.webp",
+        "src": "assets/img/s20-10.webp", "w": 1036,
         "alt": "摄影作品",
         "cap": "美食"
       }
